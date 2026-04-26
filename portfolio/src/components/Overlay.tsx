@@ -28,7 +28,7 @@ export default function Overlay({ scrollYProgress }: { scrollYProgress: MotionVa
                     Murshida
                 </h1>
                 <p className="text-xl md:text-3xl mt-4 text-white/70 font-light">
-                    Digital Marketing Specialist — Kerala&apos;s Best Freelance Marketer
+                    Digital Marketing Specialist & Graphic Designer — Kerala&apos;s Best Freelance Marketer
                 </p>
             </motion.div>
 

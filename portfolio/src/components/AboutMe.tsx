@@ -57,10 +57,10 @@ export default function AboutMe() {
           
           <div className="space-y-6 text-gray-400 text-lg md:text-xl font-light leading-relaxed">
             <p>
-              I&apos;m Murshida — Kerala&apos;s best freelance marketer and a Digital Marketing Specialist dedicated to helping businesses grow in the digital landscape.
+              I&apos;m Murshida — Kerala&apos;s best freelance marketer, Digital Marketing Specialist, and Graphic Designer dedicated to helping businesses grow in the digital landscape.
             </p>
             <p>
-              I specialize in social media strategy, SEO, content marketing, and brand building, crafting tailored solutions that drive engagement and conversions.
+              I specialize in social media strategy, SEO, content marketing, and visual brand identity, crafting tailored solutions that drive engagement and conversions through high-impact design.
             </p>
             <p>
               My approach blends creativity with data-driven insights — ensuring your brand doesn&apos;t just reach people, but truly resonates with them.
@@ -77,7 +77,20 @@ export default function AboutMe() {
               Kerala, India
             </motion.div>
             
-
+            <motion.div 
+                whileHover={{ scale: 1.05 }}
+                className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm text-sm"
+            >
+              <span className="w-2 h-2 rounded-full bg-[#06B6D4]" />
+              Graphic Design
+            </motion.div>
+            <motion.div 
+                whileHover={{ scale: 1.05 }}
+                className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm text-sm"
+            >
+              <span className="w-2 h-2 rounded-full bg-[#3B82F6]" />
+              UI/UX Design
+            </motion.div>
           </div>
         </motion.div>
 

@@ -3,10 +3,10 @@ import { ArrowUpRight } from "lucide-react";
 
 export default function Projects() {
   const projects = [
-    { id: 1, title: "Ethereal", category: "Social Media Strategy", image: "/projects/ethereal.png" },
-    { id: 2, title: "Lumina", category: "Brand Identity", image: "/projects/lumina.png" },
-    { id: 3, title: "Onyx", category: "SEO & Content", image: "/projects/onyx.png" },
-    { id: 4, title: "Synergy", category: "Ad Campaigns", image: "/projects/synergy.png" }
+    { id: 1, title: "Ethereal", category: "Brand Identity & Graphic Design", image: "/projects/ethereal.png" },
+    { id: 2, title: "Lumina", category: "Logo Design & Visuals", image: "/projects/lumina.png" },
+    { id: 3, title: "Onyx", category: "Digital Illustration", image: "/projects/onyx.png" },
+    { id: 4, title: "Synergy", category: "Marketing Collaterals", image: "/projects/synergy.png" }
   ];
 
   return (
